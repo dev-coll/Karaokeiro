@@ -41,3 +41,8 @@ are deleted together with their favorites and wish items, so avoid removing numb
 - `data/catalog/CatalogLoader.kt` – loads/reloads the bundled CSV
 - `data/Repositories.kt` – songs (search), favorites, wish list
 - `ui/` – Compose screens (Songs list done; Favorites and Wish list are placeholders)
+
+## Continuous integration
+`.github/workflows/ci.yml` runs on every pull request and on pushes to `main`: it builds the debug APK
+(which also checks `songs.csv`) and runs all unit tests. A debug APK is attached to each successful run
+for 7 days. Test reports are attached when a run fails.
